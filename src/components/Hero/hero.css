@@ -45,12 +45,17 @@
 .hero-content button{
     border: none;
     padding: 10px 20px;
-    background-color: var(--green);
+    background-color: var(--black);
+    color: var(--green);
     border-radius: 15px;
     margin-top: 10px;
     margin-bottom: 15px;
     cursor: pointer;
     transition: 0.3s all ease;
+}
+.hero-content span{
+    color: var(--green);
+    opacity: 1;
 }
 .hero-content button:hover{
     background-color: #75b527;

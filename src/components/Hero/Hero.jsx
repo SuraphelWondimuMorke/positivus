@@ -7,7 +7,7 @@ function Hero() {
     <div className="hero">
       <img className="spin" src={spin} />
         <div className="hero-content">
-            <h1>Navigating the <br /> digital landscape <br />fro success</h1>
+            <h1>Navigating the <br /> <span>digital</span> landscape <br />for success</h1>
             <p>Our digital marketing agency helps businesses <br />
             grow and succees online through a range of <br />
             services including SEO,PPC,social media marketing, <br />

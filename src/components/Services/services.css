@@ -1,0 +1,83 @@
+:root{
+    --green:#b9ff66;
+    --black:#191A23;
+    --white:#f3f3f3;
+}
+.services-container{
+    display: flex;
+    flex-direction: column;
+    font-family: 'poppins';
+    justify-content: center;
+
+    padding: 0 3rem ;
+    animation: card-appear linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 100%;
+}
+@keyframes card-appear {
+    from {
+        filter: saturate(0) contrast(4) brightness(.1) blur(5px);
+        opacity: 0;
+        scale: .85;
+        translate: 0 4rem;
+    }
+
+    to {
+        filter: saturate(1) contrast(1) brightness(1) blur(0);
+        opacity: 1;
+        scale: 1;
+        translate: 0 0;
+    }
+}
+
+.services-container .service-header{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 2rem;
+}
+.services-container .service-header h3{
+    background-color: var(--green);
+    padding: 7px 10px;
+    border-radius: 5px;
+}
+.services-container .service-header p{
+    font-size: 0.7em;
+    font-weight: light;
+}
+.services-container .card-container .card{
+    position: relative;
+}
+.services-container .card-container .card img{
+   
+    
+    width: 100px;
+}
+
+.card-container{
+    display: grid;
+    grid-template-columns:repeat(auto-fit, minmax(min(100%, 400px), 1fr));
+    gap: 1rem;
+    transition: 0.3s all ease;
+}
+.card{
+    background-color: #f3f3f3;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    border-radius: 15px;
+    
+}
+.card h5{
+    font-size: 1.5em;
+}
+.car
+
+@media screen and(max-width:800px) {
+   
+
+    
+}

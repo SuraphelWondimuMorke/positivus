@@ -1,0 +1,26 @@
+import heroImage from "../../assets/undraw_online-ad_703t.svg";
+import './hero.css'
+import spin from '../../assets/spin.png'
+
+function Hero() {
+  return (
+    <div className="hero">
+      <img className="spin" src={spin} />
+        <div className="hero-content">
+            <h1>Navigating the <br /> digital landscape <br />fro success</h1>
+            <p>Our digital marketing agency helps businesses <br />
+            grow and succees online through a range of <br />
+            services including SEO,PPC,social media marketing, <br />
+            and content creation</p>
+
+            <button>Book a consultation</button>
+
+        </div>
+        <div className="hero-image">
+            <img   src={heroImage} alt="Online advertising illustration" />
+        </div>
+    </div>
+  )
+}
+
+export default Hero

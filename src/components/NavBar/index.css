@@ -1,0 +1,141 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --green:#b9ff66;
+    --black:#191A23;
+    --white:#f3f3f3;
+}
+.sidebar{
+    position: fixed;
+    top: 0;
+    right: 0;
+    margin: 0;
+    display: none;
+    flex-direction: column;
+    background-color: rgba(255, 255, 255, 0.982);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    height: 100vh;
+    border-radius: 5px;
+    box-shadow: 0  5px 20px rgba(0, 0, 0, 0.046);
+    align-items: flex-end;
+    padding-right: 10px;
+    justify-content: center;
+    gap: 1rem;
+    z-index: 1000;
+    transition: 0.3s all ease;
+    animation: sidebar-slide-in 0.3s ease both;
+    width: 150px;
+}
+@keyframes sidebar-slide-in{
+    from{
+        transform: translateX(100%);
+    }
+    to{
+        transform: translateX(0);
+    }
+}
+.sidebar li{
+    padding-right: 10px;
+}
+
+ul li a{
+    text-decoration: none;
+    cursor: pointer;
+    color: var(--black);
+    transition: 0.1s all ease;
+}
+ul li a:hover{
+    color: var(--green);
+}
+ul li a.active{
+    color: var(--green);
+}
+
+ul li{
+    list-style-type: none;
+}
+.logo{
+    margin-left: 2rem;
+    font-size: 1.5em;
+    font-weight: bolder;
+    color: var(--black);
+}
+
+nav{
+    position: sticky;
+    top: 0;
+    display: flex;
+    width: 100%;
+    box-sizing: border-box;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'poppins';
+    color: #191a23;
+    border: 1px solid #191a23  ;
+    margin-top: 0;
+    background-color: rgba(255, 255, 255, 0.452);
+    backdrop-filter: blur(5px);
+    z-index: 1000;
+}
+.mainbar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:1rem;
+    font-size: 0.9em;
+    margin-right: 5rem;
+    transition: 0.3s all ease;
+}
+.button{
+    border: 1px solid #191a23 ;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+.button:hover{
+    background-color: var(--black);
+    
+}
+#home-btn{
+    display: none;
+}
+#close-btn{
+    font-size: 3em;
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    cursor: pointer;
+    transition: 0.3s all ease;
+    
+
+}
+#close-btn:hover{
+    color: #616161;
+}
+
+@media screen and (max-width:1000px) {
+
+    .mainbar{
+        display: none;
+    }
+    .sidebar{
+        display: flex;
+    }
+    #home-btn{
+    display: block;
+    margin-right: 3rem;
+    font-size: 2rem;
+    cursor: pointer;
+    transition: 0.2s all ease;
+}
+#home-btn:hover{
+    color:gray;
+}
+
+
+    
+}

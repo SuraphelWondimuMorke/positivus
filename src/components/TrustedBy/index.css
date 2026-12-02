@@ -1,0 +1,47 @@
+.trusted-by img{
+    width: 100px;
+    height: auto;
+    
+
+}
+.trusted-by{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 7rem;
+    margin-top: 2rem;
+    animation: image-appear;
+    animation-timeline: view();
+    animation-range: entry 60% 90vh;
+}
+@keyframes image-appear {
+  from {
+    filter: saturate(0) contrast(4) brightness(.1) blur(3px);
+    opacity: 0;
+    scale: .95;
+    translate: 0 4rem;
+  }
+}
+
+@media screen and (max-width:930px){
+    .trusted-by img{
+    width: 50px;
+    height: auto;
+
+}
+.trusted-by{
+    
+    gap: 3rem;
+}
+
+
+    
+}
+@media screen and (max-width:450px){
+    .trusted-by{
+    
+    gap: 3px;
+}
+
+}

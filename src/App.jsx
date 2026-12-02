@@ -4,6 +4,7 @@ import Services from "./components/Services/Services";
 import Hero from "./components/Hero/Hero";
 import TrustedBy from "./components/TrustedBy/TrustedBy";
 import Proposal from "./components/Proposal/Proposal";
+import UseCases from "./components/UseCases/UseCases";
 import './app.css'
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
     <TrustedBy />
     <Services />
     <Proposal />
+    <UseCases />
   
 
     </>

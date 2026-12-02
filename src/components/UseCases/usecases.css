@@ -1,0 +1,88 @@
+:root {
+  --green: #b9ff66;
+  --black: #191a23;
+  --white: #f3f3f3;
+}
+.usecase-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  animation: image-appear linear both;
+  animation-timeline: view();
+  animation-range: entry 0% entry 100%;
+}
+@keyframes image-appear {
+  from {
+    filter: saturate(0) contrast(4) brightness(0.1) blur(2px);
+    opacity: 0;
+    scale: 0.95;
+    translate: 0 1rem;
+  }
+
+  to {
+    filter: saturate(1) contrast(1) brightness(1) blur(0);
+    opacity: 1;
+    scale: 1;
+    translate: 0 0;
+  }
+}
+.usecase-container .header {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+.usecase-container .header h2 {
+  background-color: var(--green);
+  color: var(--black);
+  padding: 0.8rem;
+}
+.usecase-card-container {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  background-color: var(--black);
+  padding: 2rem 3rem;
+  border-radius: 25px;
+}
+.usecase-card-content p {
+  color: var(--white);
+}
+.usecase-card-content span {
+  color: var(--green);
+}
+
+@media screen and (max-width: 1040px) {
+  .usecase-card-container {
+    font-size: 12px;
+  }
+}
+@media screen and (max-width: 600px) {
+  .usecase-card-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: 25rem;
+    font-size: 1em;
+  }
+  .usecase-container .header {
+    font-size: 0.8em;
+  }
+}
+@media screen and (max-width: 800px) {
+  .usecase-container h2 {
+    font-size: 15px;
+  }
+}
+@media screen and (max-width: 550px) {
+  .usecase-card-container {
+    width: 18rem;
+    font-size: 0.9em;
+  }
+}

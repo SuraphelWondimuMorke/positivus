@@ -1,21 +1,18 @@
-:root{
-    --green:#b9ff66;
-    --black:#191A23;
-    --white:#f3f3f3;
+:root {
+  --green: #b9ff66;
+  --black: #191a23;
+  --white: #f3f3f3;
 }
 
-.indicator-container{
-    position: sticky;
-    top: 0;
-    z-index: 2000;
-    width: 100%;
-    
-    
-
+.indicator-container {
+  position: sticky;
+  top: 0;
+  z-index: 2000;
+  width: 100%;
 }
-.indicator{
-    background:linear-gradient(0deg,#b9ff66,#beff6f);
-    height: 4px;
-    transition: ease;
-    border-radius: 25px;
+.indicator {
+  background: linear-gradient(0deg, #b9ff66, #beff6f);
+  height: 4px;
+  transition: ease;
+  border-radius: 25px;
 }

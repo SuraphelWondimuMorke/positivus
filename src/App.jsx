@@ -3,6 +3,7 @@ import NavBar from "./components/NavBar/NavBar";
 import Services from "./components/Services/Services";
 import Hero from "./components/Hero/Hero";
 import TrustedBy from "./components/TrustedBy/TrustedBy";
+import Proposal from "./components/Proposal/Proposal";
 import './app.css'
 
 function App() {
@@ -13,6 +14,7 @@ function App() {
     <Hero />
     <TrustedBy />
     <Services />
+    <Proposal />
   
 
     </>

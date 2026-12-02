@@ -1,0 +1,43 @@
+:root{
+    --green:#b9ff66;
+    --black:#191A23;
+    --white:#f3f3f3;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'poppins';
+    margin: 2rem 0;
+    padding: 5rem;
+}
+.container img{
+    max-width:200px;
+}
+.container .proposal-container{
+    background-color: var(--black);
+    width: 70%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 2rem;
+    border-radius: 25px;
+}
+.container .proposal-container h5{
+    font-size: 1.5em;
+    color: var(--green);
+}
+.container .proposal-container p{
+    color: var(--white);
+    font-size: 0.8em;
+}
+.container .proposal-container button{
+    border: none;
+    padding: 10px 10px ;
+    border-radius: 10px;
+    transition: 0.3s ease all;
+    cursor:pointer;
+}
+
+
+

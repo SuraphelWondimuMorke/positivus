@@ -68,16 +68,15 @@
     justify-content: space-between;
     align-items: center;
     padding: 1rem 2rem;
-    border-radius: 15px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s all ease;
     
+}
+.card:hover{
+    transform: translateY(-5px);
 }
 .card h5{
     font-size: 1.5em;
 }
-.car
 
-@media screen and(max-width:800px) {
-   
-
-    
-}

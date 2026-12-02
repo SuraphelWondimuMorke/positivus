@@ -2,7 +2,7 @@ import "./usecases.css";
 
 function UseCases() {
   return (
-    <div className="usecase-container">
+    <div id="usecase" className="usecase-container">
       <div className="header">
         <h2>Case Studies</h2>
         <p>

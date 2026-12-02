@@ -28,7 +28,7 @@ function NavBar() {
             <a href="">Services</a>
           </li>
           <li>
-            <a href="">Use Cases</a>
+            <a href="#usecase">Use Cases</a>
           </li>
           <li>
             <a href="">Pricing</a>

@@ -1,72 +1,61 @@
+import { useState } from "react";
+import { Link } from "react-router";
 import "./index.css";
 
-function NavBar() {
-  const handleOpenSideBar = () => {
-    const sidebar = document.querySelector(".sidebar");
-    sidebar.style.display = "flex";
-    sidebar.style.transform = "translateX(0)";
-  };
-  const handleCloseSideBar = () => {
-    const sidebar = document.querySelector(".sidebar");
-    sidebar.style.display = "none";
+const navigationLinks = [
+  { label: "Services", to: "/#services" },
+  { label: "Use Cases", to: "/#usecase" },
+  { label: "Request a quote", to: "/#contactus", isCta: true },
+];
 
-    console.log("clicked");
-  };
+function NavBar() {
+  const [sidebarOpen, setSidebarOpen] = useState(false);
+
+  const renderLinks = (isSidebar = false) =>
+    navigationLinks.map(({ label, to, isCta }) => (
+      <li className={isCta && !isSidebar ? "button" : undefined} key={label}>
+        <Link
+          className={isCta && isSidebar ? "sidebar-cta" : undefined}
+          to={to}
+          onClick={() => setSidebarOpen(false)}
+        >
+          {label}
+        </Link>
+      </li>
+    ));
 
   return (
-    <nav>
+    <nav aria-label="Main navigation">
       <div className="logo">
-        <h4>Positivus</h4>
+        <Link to="/#home" aria-label="Positivus home">Positivus</Link>
       </div>
       <div className="nav-links">
-        <ul className="sidebar">
-          <i onClick={handleCloseSideBar} id="close-btn" class="bx bx-x"></i>
-          <li>
-            <a href="">About us</a>
+        <ul className={`sidebar${sidebarOpen ? " sidebar-open" : ""}`} id="mobile-navigation">
+          <li className="sidebar-close">
+            <button
+              onClick={() => setSidebarOpen(false)}
+              id="close-btn"
+              type="button"
+              aria-label="Close menu"
+            >
+              <i className="bx bx-x" />
+            </button>
           </li>
-          <li>
-            <a href="">Services</a>
-          </li>
-          <li>
-            <a href="#usecase">Use Cases</a>
-          </li>
-          <li>
-            <a href="">Pricing</a>
-          </li>
-          <li>
-            <a href="">Blog</a>
-          </li>
-          <li>
-            <a href="">Request a qoute</a>
-          </li>
+          {renderLinks(true)}
         </ul>
         <ul className="mainbar">
-          <li>
-            <a href="">About us</a>
-          </li>
-          <li>
-            <a href="">Services</a>
-          </li>
-          <li>
-            <a href="">Use Cases</a>
-          </li>
-          <li>
-            <a href="">Pricing</a>
-          </li>
-          <li>
-            <a href="">Blog</a>
-          </li>
-          <li className="button">
-            <a href="">Request a qoute</a>
-          </li>
+          {renderLinks()}
         </ul>
-        <span
-          onClick={handleOpenSideBar}
+        <button
+          onClick={() => setSidebarOpen(true)}
           id="home-btn"
-          class="material-symbols-outlined"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded={sidebarOpen}
+          aria-controls="mobile-navigation"
         >
-          menu
-        </span>
+          <span className="material-symbols-outlined">menu</span>
+        </button>
       </div>
     </nav>
   );

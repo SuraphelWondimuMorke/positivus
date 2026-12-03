@@ -4,7 +4,7 @@ import spin from "../../assets/spin.png";
 
 function Hero() {
   return (
-    <div className="hero">
+    <div id="home" className="hero">
       <img className="spin" src={spin} />
       <div className="hero-content">
         <h1>

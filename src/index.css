@@ -1,3 +1,10 @@
 body{
     font-family: 'poppins';
 }
+
+#home,
+#services,
+#usecase,
+#contactus {
+    scroll-margin-top: 6rem;
+}

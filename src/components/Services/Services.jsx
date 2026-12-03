@@ -8,7 +8,7 @@ import "./services.css";
 
 function Services() {
   return (
-    <div className="services-container">
+    <div id="services" className="services-container">
       <div className="service-header">
         <h3>Services</h3>
         <p>

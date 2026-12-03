@@ -59,6 +59,19 @@ body {
   border: 1px solid var(--black);
   text-align: center;
 }
+.sidebar li.sidebar-close {
+  position: absolute;
+  top: 1rem;
+  right: 1.25rem;
+  list-style: none;
+}
+.sidebar.sidebar-open {
+  display: flex;
+}
+.sidebar .sidebar-cta {
+  border: 1px solid var(--black);
+  text-align: center;
+}
 
 ul li a {
   text-decoration: none;
@@ -81,6 +94,10 @@ ul li {
   font-size: 1.5em;
   font-weight: bolder;
   color: var(--black);
+}
+.logo a {
+  color: inherit;
+  text-decoration: none;
 }
 
 nav {
@@ -120,12 +137,18 @@ nav {
 }
 #home-btn {
   display: none;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
 }
 #close-btn {
+  display: block;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--black);
   font-size: 3em;
-  position: absolute;
-  top: 1rem;
-  right: 1.25rem;
   cursor: pointer;
   transition: 0.3s all ease;
 }

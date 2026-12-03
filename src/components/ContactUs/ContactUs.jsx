@@ -2,7 +2,7 @@ import './contactus.css'
 
 function ContactUs() {
   return (
-    <section className="contactus-section" aria-labelledby="contactus-title">
+    <section id="contactus" className="contactus-section" aria-labelledby="contactus-title">
       <div className="contactus-header">
         <h2 id="contactus-title">Contact Us</h2>
         <p>Have a question or want to work together? Send us a message.</p>

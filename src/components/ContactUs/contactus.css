@@ -8,6 +8,9 @@
   width: min(72rem, calc(100% - 2rem));
   margin: 5rem auto;
   color: var(--black);
+  animation: section-appear linear both;
+  animation-timeline: view();
+  animation-range: entry 0% entry 80%;
 }
 
 .contactus-header {

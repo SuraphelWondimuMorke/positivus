@@ -8,3 +8,19 @@ body{
 #contactus {
     scroll-margin-top: 6rem;
 }
+
+@keyframes section-appear {
+    from {
+        filter: saturate(0) contrast(4) brightness(0.1) blur(2px);
+        opacity: 0;
+        scale: 0.95;
+        translate: 0 1rem;
+    }
+
+    to {
+        filter: saturate(1) contrast(1) brightness(1) blur(0);
+        opacity: 1;
+        scale: 1;
+        translate: 0 0;
+    }
+}

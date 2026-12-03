@@ -1,0 +1,93 @@
+:root {
+  --green: #b9ff66;
+  --black: #191a23;
+  --white: #f3f3f3;
+}
+.work-progress-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s all ease;
+     animation: image-appear linear both;
+  animation-timeline: view();
+  animation-range: entry 0% entry 100%;
+}
+@keyframes image-appear {
+  from {
+    filter: saturate(0) contrast(4) brightness(0.1) blur(2px);
+    opacity: 0;
+    scale: 0.95;
+    translate: 0 1rem;
+  }
+
+  to {
+    filter: saturate(1) contrast(1) brightness(1) blur(0);
+    opacity: 1;
+    scale: 1;
+    translate: 0 0;
+  }
+}
+
+.question {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--green);
+    color: var(--black);
+    width: min(48rem, calc(100vw - 2rem));
+    box-sizing: border-box;
+    padding: 1rem 2rem;
+    border: 1px solid var(--white);
+    border-radius: 25px;
+    white-space: pre-line;
+    transition: 0.3s all ease;
+    margin: 1rem 0;
+}
+.title-block{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+    transition: 0.3s all ease;
+}
+.title-block i{
+    cursor: pointer;
+    font-size: 2em;
+    flex: 0 0 auto;
+}
+.title-block h3 {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+.question > p {
+    width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+    animation: description-reveal 200ms ease-out;
+}
+
+@keyframes description-reveal {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    
+}
+
+@media (max-width: 600px) {
+    .question {
+        padding: 1rem;
+    }
+
+    .title-block {
+        gap: 1rem;
+    }
+}

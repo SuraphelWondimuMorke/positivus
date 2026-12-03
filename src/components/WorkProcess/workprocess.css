@@ -11,7 +11,7 @@
     transition: 0.3s all ease;
      animation: image-appear linear both;
   animation-timeline: view();
-  animation-range: entry 0% entry 100%;
+  animation-range: entry 0% entry 80%;
 }
 @keyframes image-appear {
   from {
@@ -63,6 +63,15 @@
     min-width: 0;
     overflow-wrap: anywhere;
 }
+.header{
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+.header h2{
+    background-color: var(--green);
+    color: #191a23;
+}
 .question > p {
     width: 100%;
     box-sizing: border-box;
@@ -83,6 +92,25 @@
 }
 
 @media (max-width: 600px) {
+    .work-progress-container > .header {
+        width: min(48rem, calc(100vw - 2rem));
+        box-sizing: border-box;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+
+    .work-progress-container > .header h2 {
+        margin: 0;
+        padding: 0.5rem 0.75rem;
+        font-size: clamp(1.25rem, 6vw, 1.75rem);
+    }
+
+    .work-progress-container > .header p {
+        margin: 0;
+        font-size: 0.95rem;
+    }
+
     .question {
         padding: 1rem;
     }

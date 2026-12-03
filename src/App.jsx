@@ -5,22 +5,21 @@ import Hero from "./components/Hero/Hero";
 import TrustedBy from "./components/TrustedBy/TrustedBy";
 import Proposal from "./components/Proposal/Proposal";
 import UseCases from "./components/UseCases/UseCases";
-import './app.css'
+import WorkProcess from "./components/WorkProcess/WorkProcess";
 
 function App() {
   return (
     <>
-    <ScrollIndicator />
-    <NavBar />
-    <Hero />
-    <TrustedBy />
-    <Services />
-    <Proposal />
-    <UseCases />
-  
-
+      <ScrollIndicator />
+      <NavBar />
+      <Hero />
+      <TrustedBy />
+      <Services />
+      <Proposal />
+      <UseCases />
+      <WorkProcess />
+      
     </>
-    
   );
 }
 

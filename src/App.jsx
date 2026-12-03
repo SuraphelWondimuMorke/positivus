@@ -6,6 +6,7 @@ import TrustedBy from "./components/TrustedBy/TrustedBy";
 import Proposal from "./components/Proposal/Proposal";
 import UseCases from "./components/UseCases/UseCases";
 import WorkProcess from "./components/WorkProcess/WorkProcess";
+import ContactUs from './components/ContactUs/ContactUs'
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
       <Proposal />
       <UseCases />
       <WorkProcess />
+      <ContactUs />
       
     </>
   );

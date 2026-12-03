@@ -1,0 +1,131 @@
+:root {
+  --green: #b9ff66;
+  --black: #191a23;
+  --white: #f3f3f3;
+}
+
+.contactus-section {
+  width: min(72rem, calc(100% - 2rem));
+  margin: 5rem auto;
+  color: var(--black);
+}
+
+.contactus-header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.contactus-header h2 {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 0.35rem 0.75rem;
+  border-radius: 0.35rem;
+  background-color: var(--green);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.contactus-header p {
+  max-width: 32rem;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.contactus-container {
+  box-sizing: border-box;
+  padding: clamp(1.25rem, 5vw, 3rem);
+  border-radius: 2rem;
+  background-color: var(--white);
+}
+
+.contactus-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.75rem;
+  max-width: 42rem;
+}
+
+.contactus-form label {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.contactus-form input,
+.contactus-form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--black);
+  border-radius: 0.75rem;
+  background-color: var(--white);
+  color: var(--black);
+  font: inherit;
+}
+
+.contactus-form textarea {
+  min-height: 9rem;
+  resize: vertical;
+}
+
+.contactus-form input:focus-visible,
+.contactus-form textarea:focus-visible,
+.contactus-form button:focus-visible {
+  outline: 3px solid var(--green);
+  outline-offset: 3px;
+}
+
+.contactus-form button {
+  width: 100%;
+  margin-top: 0.75rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--black);
+  border-radius: 0.75rem;
+  background-color: var(--black);
+  color: var(--white);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.contactus-form button:hover {
+  background-color: var(--green);
+  color: var(--black);
+}
+
+@media (min-width: 42rem) {
+  .contactus-form {
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    column-gap: 1.5rem;
+  }
+
+  .contactus-form label {
+    margin-top: 0;
+  }
+
+  .contactus-form button {
+    grid-column: 2;
+    width: auto;
+    justify-self: start;
+  }
+}
+
+@media (max-width: 36rem) {
+  .contactus-section {
+    margin-block: 3rem;
+  }
+
+  .contactus-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .contactus-container {
+    border-radius: 1.25rem;
+  }
+}

@@ -14,7 +14,11 @@ function WorkProcess() {
 
   return (
     <div className="work-progress-container">
-      <div className="header"></div>
+      <div className="header">
+        <h2>Our working progress</h2>
+        <p>step-by-step guide to achieve <br />
+        your business goals </p>
+      </div>
       {
         data && data.length == 0 ? <p>error to load data</p> :
         data.map((dataItem,index)=>{

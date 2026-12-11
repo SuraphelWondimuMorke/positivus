@@ -15,7 +15,7 @@ function Proposal() {
         </p>
         <button>get your free proposal</button>
       </div>
-      <div className="img"><img src={Astro}  /></div>
+      <div className="img"><img src={Astro} alt="" loading="lazy" decoding="async" /></div>
     </div>
     </div>
   );

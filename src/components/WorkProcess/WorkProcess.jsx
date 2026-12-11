@@ -26,11 +26,15 @@ function WorkProcess() {
             <div className="question">
               <div className="title-block">
                 <h3>{dataItem.title} </h3>
-              {
-                selected === dataItem.id ?
-                  <i className='bx bx-minus-circle' onClick={() => handleToggle(dataItem.id)}></i> :
-                  <i className='bx bx-plus-circle' onClick={() => handleToggle(dataItem.id)}></i>
-              }
+              <button
+                className="accordion-toggle"
+                type="button"
+                aria-label={selected === dataItem.id ? "Collapse step" : "Expand step"}
+                aria-expanded={selected === dataItem.id}
+                onClick={() => handleToggle(dataItem.id)}
+              >
+                {selected === dataItem.id ? "−" : "+"}
+              </button>
               </div>
               {selected === dataItem.id && <p>{dataItem.description}</p>}
             </div>

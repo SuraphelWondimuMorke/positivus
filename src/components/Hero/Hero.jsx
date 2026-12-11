@@ -1,11 +1,11 @@
 import heroImage from "../../assets/undraw_online-ad_703t.svg";
 import "./hero.css";
-import spin from "../../assets/spin.png";
+import spin from "../../assets/spin-small.png";
 
 function Hero() {
   return (
     <div id="home" className="hero">
-      <img className="spin" src={spin} />
+      <img className="spin" src={spin} alt="" />
       <div className="hero-content">
         <h1>
           Navigating the <br /> <span>digital</span> landscape <br />
@@ -21,7 +21,12 @@ function Hero() {
         <button>Book a consultation</button>
       </div>
       <div className="hero-image">
-        <img src={heroImage} alt="Online advertising illustration" />
+        <img
+          src={heroImage}
+          alt="Online advertising illustration"
+          fetchPriority="high"
+          decoding="async"
+        />
       </div>
     </div>
   );

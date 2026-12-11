@@ -38,7 +38,7 @@ function NavBar() {
               type="button"
               aria-label="Close menu"
             >
-              <i className="bx bx-x" />
+              <span aria-hidden="true">×</span>
             </button>
           </li>
           {renderLinks(true)}
@@ -54,7 +54,7 @@ function NavBar() {
           aria-expanded={sidebarOpen}
           aria-controls="mobile-navigation"
         >
-          <span className="material-symbols-outlined">menu</span>
+          <span aria-hidden="true">☰</span>
         </button>
       </div>
     </nav>

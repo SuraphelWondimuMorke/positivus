@@ -8,7 +8,7 @@ import "./services.css";
 
 function Services() {
   return (
-    <div id="services" className="services-container">
+    <div className="services-container">
       <div className="service-header">
         <h3>Services</h3>
         <p>
@@ -24,11 +24,11 @@ function Services() {
               Search Engine <br /> Optimization
             </h5>
             <span>
-              <i class="bx bxs-right-top-arrow-circle"></i> learn more
+              <span className="learn-more-icon" aria-hidden="true">↗</span> learn more
             </span>
           </div>
 
-          <img src={webSearchImage} />
+          <img src={webSearchImage} alt="" loading="lazy" decoding="async" />
         </div>
         <div className="card  " id="second">
           <div className="text">
@@ -37,11 +37,11 @@ function Services() {
               Advertising
             </h5>
             <span>
-              <i class="bx bxs-right-top-arrow-circle"></i> learn more
+              <span className="learn-more-icon" aria-hidden="true">↗</span> learn more
             </span>
           </div>
 
-          <img src={clickInteractionImage} />
+          <img src={clickInteractionImage} alt="" loading="lazy" decoding="async" />
         </div>
         <div className="card " id="third">
           <div className="text">
@@ -50,11 +50,11 @@ function Services() {
               Marketing
             </h5>
             <span>
-              <i class="bx bxs-right-top-arrow-circle"></i> learn more
+              <span className="learn-more-icon" aria-hidden="true">↗</span> learn more
             </span>
           </div>
 
-          <img src={socialMediaImage} />
+          <img src={socialMediaImage} alt="" loading="lazy" decoding="async" />
         </div>
         <div className="card " id="fourth">
           <div className="text">
@@ -63,11 +63,11 @@ function Services() {
               Marketing
             </h5>
             <span>
-              <i class="bx bxs-right-top-arrow-circle"></i> learn more
+              <span className="learn-more-icon" aria-hidden="true">↗</span> learn more
             </span>
           </div>
 
-          <img src={messageSentImage} />
+          <img src={messageSentImage} alt="" loading="lazy" decoding="async" />
         </div>
         <div className="card " id="fifth">
           <div className="text">
@@ -76,11 +76,11 @@ function Services() {
               Creation
             </h5>
             <span>
-              <i class="bx bxs-right-top-arrow-circle"></i> learn more
+              <span className="learn-more-icon" aria-hidden="true">↗</span> learn more
             </span>
           </div>
 
-          <img src={creativeDesignerImage} />
+          <img src={creativeDesignerImage} alt="" loading="lazy" decoding="async" />
         </div>
         <div className="card " id="sixth">
           <div className="text">
@@ -89,11 +89,11 @@ function Services() {
               Tracking
             </h5>
             <span>
-              <i class="bx bxs-right-top-arrow-circle"></i> learn more
+              <span className="learn-more-icon" aria-hidden="true">↗</span> learn more
             </span>
           </div>
 
-          <img src={analyticsImage} />
+          <img src={analyticsImage} alt="" loading="lazy" decoding="async" />
         </div>
       </div>
     </div>

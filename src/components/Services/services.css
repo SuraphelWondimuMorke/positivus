@@ -6,7 +6,6 @@
 .services-container{
     display: flex;
     flex-direction: column;
-    font-family: 'poppins';
     justify-content: center;
 
     padding: 0 3rem ;
@@ -50,9 +49,17 @@
     position: relative;
 }
 .services-container .card-container .card img{
-   
-    
     width: 100px;
+}
+.learn-more-icon {
+    display: inline-flex;
+    width: 1.2em;
+    height: 1.2em;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    line-height: 1;
 }
 
 .card-container{

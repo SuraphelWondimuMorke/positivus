@@ -1,15 +1,17 @@
 import { useEffect } from "react";
 import { BrowserRouter, useLocation } from "react-router";
+import DeferredSection from "./components/DeferredSection/DeferredSection";
 import ScrollIndicator from "./components/ScrollIndicator/ScrollIndicator";
 import NavBar from "./components/NavBar/NavBar";
-import Services from "./components/Services/Services";
 import Hero from "./components/Hero/Hero";
-import TrustedBy from "./components/TrustedBy/TrustedBy";
-import Proposal from "./components/Proposal/Proposal";
-import UseCases from "./components/UseCases/UseCases";
-import WorkProcess from "./components/WorkProcess/WorkProcess";
-import ContactUs from './components/ContactUs/ContactUs'
-import Footer from "./components/Footer/Footer";
+
+const loadTrustedBy = () => import("./components/TrustedBy/TrustedBy");
+const loadServices = () => import("./components/Services/Services");
+const loadProposal = () => import("./components/Proposal/Proposal");
+const loadUseCases = () => import("./components/UseCases/UseCases");
+const loadWorkProcess = () => import("./components/WorkProcess/WorkProcess");
+const loadContactUs = () => import("./components/ContactUs/ContactUs");
+const loadFooter = () => import("./components/Footer/Footer");
 
 function ScrollToSection() {
   const { hash } = useLocation();
@@ -33,13 +35,13 @@ function App() {
       <ScrollIndicator />
       <NavBar />
       <Hero />
-      <TrustedBy />
-      <Services />
-      <Proposal />
-      <UseCases />
-      <WorkProcess />
-      <ContactUs />
-      <Footer />
+      <DeferredSection load={loadTrustedBy} label="Trusted by" variant="trustedby" />
+      <DeferredSection id="services" load={loadServices} label="Services" variant="services" />
+      <DeferredSection load={loadProposal} label="Proposal" variant="proposal" />
+      <DeferredSection id="usecase" load={loadUseCases} label="Case studies" variant="usecases" />
+      <DeferredSection load={loadWorkProcess} label="Work process" variant="workprocess" />
+      <DeferredSection id="contactus" load={loadContactUs} label="Contact us" variant="contact" />
+      <DeferredSection load={loadFooter} label="Footer" variant="footer" />
     </BrowserRouter>
   );
 }

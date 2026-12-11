@@ -54,10 +54,16 @@
     gap: 3rem;
     transition: 0.3s all ease;
 }
-.title-block i{
+.title-block .accordion-toggle {
     cursor: pointer;
-    font-size: 2em;
+    font-size: 1.5rem;
     flex: 0 0 auto;
+    width: 2rem;
+    height: 2rem;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    background: transparent;
+    line-height: 1;
 }
 .title-block h3 {
     min-width: 0;

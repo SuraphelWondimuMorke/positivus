@@ -2,7 +2,7 @@ import "./usecases.css";
 
 function UseCases() {
   return (
-    <div id="usecase" className="usecase-container">
+    <div className="usecase-container">
       <div className="header">
         <h2>Case Studies</h2>
         <p>
@@ -20,7 +20,7 @@ function UseCases() {
             25% increase in sales.
           </p>
           <span>
-            <i class="bx bxs-right-top-arrow-circle"></i> learn more
+            <span className="learn-more-icon" aria-hidden="true">↗</span> learn more
           </span>
         </div>
         <div className="usecase-card-content">
@@ -33,7 +33,7 @@ function UseCases() {
           </p>
 
           <span>
-            <i class="bx bxs-right-top-arrow-circle"></i> learn more
+            <span className="learn-more-icon" aria-hidden="true">↗</span> learn more
           </span>
         </div>
         <div className="usecase-card-content">
@@ -46,7 +46,7 @@ function UseCases() {
           </p>
 
           <span>
-            <i class="bx bxs-right-top-arrow-circle"></i> learn more
+            <span className="learn-more-icon" aria-hidden="true">↗</span> learn more
           </span>
         </div>
       </div>

@@ -10,18 +10,17 @@ function ScrollIndicator() {
       document.documentElement.scrollHeight -
       document.documentElement.clientHeight;
 
-    let width = Math.floor((scroll / height) * 100);
+    let width = height > 0 ? Math.floor((scroll / height) * 100) : 0;
     setScrollPercentage(width);
-    console.log(scrollPercentage);
   }
 
   useEffect(() => {
-    window.addEventListener("scroll", handleScrollIndicator);
+    window.addEventListener("scroll", handleScrollIndicator, { passive: true });
 
     return () => {
-      window.removeEventListener("scroll", () => {});
+      window.removeEventListener("scroll", handleScrollIndicator);
     };
-  });
+  }, []);
 
   return (
     <div className="indicator-container">
